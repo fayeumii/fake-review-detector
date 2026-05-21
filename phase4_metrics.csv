@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC,Samples,Inference_time_s
+Phi-4-mini-instruct (Zero-Shot),0.5667,0.5373,0.96,0.689,,150,1322.6

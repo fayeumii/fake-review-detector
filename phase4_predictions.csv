@@ -1,0 +1,592 @@
+text_,binary_label,pred,correct,response
+"This is a nice solid, heavy cabinet pull.  The satin nickel finish is good.  It was very easy to replace existing hardware.  I would highly recommend this product.",0,0,True,"REAL
+
+The review includes specific product details and personal context, indicating it is likely written by a genuine customer."
+"My rabbits don't like this, it's just too big for them.My lab loves this treat.I bought this for a friend's cat and she is a huge fan of",1,1,True,"FAKE
+
+The review contains vague genericity (""my rabbits,"" ""this treat"") and structural uniformity, indicating it may be computer-generated."
+"My cat loves these catnip flavor, the price was perfect and I was able to get 2 packs at once, great!",0,1,False,"FAKE
+
+The review exhibits vague genericity with phrases like ""the catnip flavor"" and ""the price was perfect,"" lacking specific product details."
+Entertaining and imaginative.  Some of the characters are very funny and full of information.  Some of the other characters are very scary.  There is also a lot of humor in this book.  It is hard to,1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive phrases and a lack of specific details."
+"I have half a dozen of these and they work just fine.  These work well and the extra light is great.  I am using them in the kitchen, in a shed, in a bathroom, in the hallway, in a bedside table, and in my back yard.  They are very bright and I can see them in the dark.  I have them on all of my lights and they all have a nice white",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"I heard so much about this book and the characters. I really enjoyed this book. I just wanted to read more about the people, places and people that we met in the book. The story was well told and kept me engaged. The characters are well developed and the characters are well developed. I found myself laughing, crying and cheering on the characters. I would recommend this book to anyone who is looking for a fun, light read.I am so glad that",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""the characters are well developed"" and lacks personal anecdotes."
+These are so weak. They barely bring in any air.,0,1,False,"FAKE
+
+The review contains vague genericity and hyper-emotionality, which are common signals of fake reviews."
+"Great lite weight outdoor convertible pant. They meet all my needs for camping, hiking, everyday wear or just lounging. They have held up to 32 consecutive days of camping with no damage or staining that would come out in the wash. Had one of the upper pocket form a opening from a stitch that was not properly lock stitched. I rate them a ten out of ten. And will buy more!",0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""Great lite weight"" and ""rate them a ten out of ten"" that lack specific product details and seem overly enthusiastic."
+Works wonderful. We use it daily. The only problem is that it takes a while to get used to.,1,1,True,"FAKE
+
+The review exhibits vague genericity with phrases like ""works wonderful"" and ""takes a while to get used to,"" lacking specific product details."
+"This historical series is set in an island with a distinct history.  There is a strong female character, an interesting historical figure, a strong male character, and a strong female character.  All of these elements are in the historical novels.  I would recommend this to anyone interested in the history of the island.  I found it fascinating and interesting to see how the island changed from a different place in the",1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive phrases and lack of specific details."
+"Fitting that the ultimate survivor of an epidemic is the one who will save her, the person who",1,1,True,"FAKE
+
+The review starts with a vague and overly emotional statement without specific product details."
+"This free kindle book contains some of the most important information I have ever come across in a book.
+
+I had a lot of fun with this book and I am definitely looking forward to reading more from this author.
+
+I received a copy of this book for an honest review.I was looking forward to reading the book, but the last part was so repetitive that I could not get into the book. I am glad I did.I enjoyed this book. I love how the heroine is a strong heroine who is strong. I liked how she was able to fight off the pain and the torment she endured. I really liked the way the characters interacted. I liked how the hero had the courage to take on a huge responsibility. It was a cute read. I would recommend it.This is a good story with lots of twists and turns. I would recommend this book to anyone.I really enjoyed the book.  It was a quick read.  I liked that the author didn't just draw me in.  I was very drawn to the",1,1,True,"FAKE
+
+The review contains repetitive and formulaic language, such as ""I love how the heroine is a strong heroine who is strong,"" which is indicative of structural uniformity."
+Worked well for a month or so. Temp is never accurate with the color scale.,0,1,False,"FAKE
+
+The review lacks specific product details and has a repetitive structure, indicating it may be computer-generated."
+"Dog lover might be an understatement for my fascination with this species but this book only reinforces my tenuous claim to sanity in light of the fact that seven dogs currently live with me. The fact that we can trust these animals with our confidences and emotional turmoil much more than most of our human companions is substatiated in Katz' writings about dogs. They are trusting and loving to a fault and yet do demand a commitment from us that far too many people do not take seriously. Thus we hear, ""It's only a dog."" The lessons learned by children and adults from dogs are important and should not be ignored or downplayed by the,""only a dog"" remark. They too love, feel pain and joy, and  suffer many of the travails of their human counterparts. For many children, coping with the loss of their dog is the first experience of death. A dog may also be their biggest source of comfort in the loss of another family member. The importance of this partnership should never be downplayed and Katz treats this with respect and brings it to light especially for those poor ""dogless"" people.",0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""Dog lover might be an understatement"" and ""to a fault,"" which are overly emotional and lack specific product details."
+We did a major remodel and chose this style of handle. It looks classy and functions smoothly. It has a sturdy fel to it when you grip it to open the door. Both the look and the functionality get 5stars!,0,1,False,"FAKE
+
+The review exhibits hyper-emotionality with extreme sentiment (""5stars"") and vague genericity (""it looks classy and functions smoothly"") without specific product details."
+"Works great. Was very easy to assemble and the materials are good. Also, my cats love them.",1,0,False,"REAL
+
+The review includes specific details about the product's assembly and materials, and it also provides a personal anecdote about the user's cats, indicating genuine customer experience."
+"I love this little box, I keep my glasses in it at night.  I have another one with a different pattern that I use to keep my hearing aids in.  It looks better on the night stand than the original holders.",0,0,True,"REAL
+
+The review includes specific product details and personal anecdotes, indicating it is written by a genuine customer."
+Highly configurable depending on system settings. The only problem is that it's not really a standard,1,1,True,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the product."
+"Never done an iPad screen before. The only reason I gave it 4 stars is because the one time I read the reviews, I thought it was the iPad itself, not the keyboard. The only thing I can say is that I am very pleased with the keyboard.",1,1,True,"FAKE
+
+The review exhibits vague genericity by referring to the iPad and keyboard without specific details, and structural uniformity with repetitive sentence structures."
+Great animated movie. Didn't think it would be as good as the original.greatThis movie was one of,1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with phrases like ""Great animated movie"" and ""didn't think it would be as good as the original"" lacking specific details and personal anecdotes."
+Never yet seen a film starring Bill Nighy that wasn't terrific.,0,1,False,"FAKE
+
+The review is overly vague and lacks specific details about the film, which is a common signal of a fake review."
+Hey for $10 you cant beat this deal. I got both this one and the more expensive big brother... for the money this is the best bang for the buck and would not hesitate in buying anouther,0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""can't beat this deal"" and ""best bang for the buck,"" which are overly enthusiastic and lack specific product details."
+These hats are absolutely amazing.  The quality is amazing.  The fit is perfect and the colors are so bright.  I am very happy with the purchase.This is a great gift. It is great for anyone looking for a multi-tool. This is a great tool for the money. It is very easy,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and over-the-top praise, which are common in fake reviews."
+"Beware! Bugs hatching from the web. The only problem is that it's kind of hard to find.I bought this for a friend who has a small dog and she had a very large ear. She had no issues with it.I was skeptical about the price but it was cheaper than the Petco stores. I was going to buy a medium but the dog is a rescue and the size is just right. I have a dog that is on a diet and a small dog so I have to be careful of my dog as they are too small for me.  I put this in a bag and it's a real good price.
+
+I would not recommend this to anyone unless you have a large dog and a small dog.I bought this for my Yorkie and it works perfectly. My dog is a little hard on toys but she loves this toy. It's well made and the squeakers are loud. She's a very picky eater.My cats love this food. My dog is about 20 lbs. and he was very picky about it.  I would recommend this food to anyone with a picky dog. I give it to my cat twice a day",1,1,True,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+The adhesive works but Quality was bad.,0,1,False,"FAKE
+
+The review lacks specific details and contains vague language, which is a common signal of a fake review."
+"I love this tool for a quick way to put some juliene carrots, jicama and zuchinni in my salads. When this blade gets too dull to do the job, I will most certainly buy another.",0,1,False,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the product, instead referring to it as ""this tool"" and ""this blade."""
+"Sad that this doesn't come with any of the critters. It is basically an add-on for those who already own some of the Calico Critter sets. For $20.00 I would have expected at least one. Well, we shall put it up until we get some of the Calica Critters to go with it. For now, all I can say us that is looks nice and well crafted and you can turn the handle and make it spin. Shrugging this one off for now. Docking 2 stars for not including that it doesn't come with a Critter anywhere in the product description.",0,1,False,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+this unit will destroy your computer. The only way you can fix it is to fix the one-time cost.  The other thing is that the sound is not,1,1,True,"FAKE
+
+The review contains hyper-emotionality with extreme sentiment (""will destroy your computer"") and vague genericity (""the other thing is that the sound is not""), which are common in fake reviews."
+"This is the only sequel to place the central figure, Prof. Horatio Smith(Leslie Howard), (Scarlet Pimpernel re-incarnate) a century and then some years in the future. Yet, knowing this, this meticulously restored yarn stands entirely alone in thought-provoking suspense, cat-and-mouse deception and thought. Cambridge Prof. Smith is traveling through Germany in wartime with a handful of students while a mysterious man rescues endangered scientists, intellectuals. Are they connected and how? The way Leslie Howard embodies this earlier Indiana Jones archaeologist so completely with all the thrills of his original Scarlet Pimpernel (disguises/surprises) yet takes on fully the seriousness of the Nazi threat to humanity with witty and thought-provoking dialogue places this above most WWII yarns. Added to the Gestapo pressures is an added tension of a cagey female (Mary Morris) pursuer seeking the identity of this war-time savior. The polished script by Leslie Howard is fantastically photographed making this a compelling lustrous addition to the WWII spy genre. A final monologue directed to the Gestapo is as valid today as it was in the 40s.",0,1,False,"FAKE
+
+The review contains vague genericity and structural uniformity, with repetitive sentence structures and lack of personal anecdotes."
+"I had already purchased ""The Way Out"" and it was a nice, interactive, and pretty.
+
+I had a friend who was a dog trainer and wanted to take her on a walk and had her harness in the trunk of the car. This was an excellent choice. The first time I put it on, the dog stopped barking and started running. I think this has helped. I just put it on and it seems to be working. I have a 60lb lab mix and it is very light weight. I would definitely recommend it to anyone who has a dog with a big head or neck and wants to work on their head.
+
+I have a 14lb lab mix and I like this harness to allow her to walk with ease. It is a bit awkward to put on, but it is sturdy enough to allow her to stretch out while walking. I would definitely recommend this to anyone who has a dog with a very large head or neck.
+
+",1,1,True,"FAKE
+
+The review lacks specific product details and has a repetitive structure."
+Very well made not huge its good for your everyday small stuff think of it as a murse (man purse),0,1,False,"FAKE
+
+The review exhibits vague genericity by referring to the product as ""very well made"" without specific details and using a vague comparison to a ""man purse."""
+I ordered this knife because it has the wide blade and I really wanted to like the handle. It is so small that it is a bit difficult to open and close. The handle is nice and tight and it is a good value for the price.I bought this for my husband for Christmas and he loves it! He is very impressed with the quality and construction. He is very happy with it. It is very easy to carry and is very useful. He will buy more for his wife!I bought this for a friend who has a small head and he uses it for just about everything.,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+I really liked the first five stories. The sixth story felt like it was not finished. I am sure that will be solved in a future set of books. The characters are well written and interesting in most of the stories. And the author wrote about most kinds of paranormal creatures.,0,1,False,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the stories or characters."
+"So far I'm liking it. A bit larger than expected but I've never had a futon before so I had no idea what to expect. Took a bit longer to assemble than some people here stated but I must be really slow, LOL! Just have to make sure you follow the directions but otherwise no issues. Time will tell how it holds up...",0,0,True,"REAL
+
+The review includes specific details about the user's experience with the futon, such as its size, assembly time, and the need to follow directions, which indicates genuine personal context."
+"Good character development, good story line and easy to read. I enjoyed all three books in the set. I would have liked each to have been easier to believe in parts of the stories. I have no direct knowledge of the FBI, however some parts of the stories just worked out too easily thus making them suspect instead of normal.",0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""good character development"" and ""easy to read"" being overly generic and lacking specific details."
+"As I have been replacing all of my outdated appliances, both small and large, with newer, faster, fancier models, I thought that this replacement for my 25-year old toaster would be ""the bomb"".
+
+ Unfortunately I was to be disappointed. The ""forward-facing"" slots are convenient, and the little lever that allows you to lift your toast out when it is done are well-designed. The toaster sensitivity buttons allow for a range of settings (burnt-just warmed). There is a button for ""thawing"" but I have yet to see that it does anything other than toast the item inserted. The slots are wonderfully wide for even the largest bagel, yet accomodate regular bread well. The stay-cool to the touch outside is very nice.
+
+ The problem? It toasts one side crispy, the other luke-warm. I find it necessary to switch slots and give it an extra few seconds (as the left slot cooks more on the right side, and the right slot cooks more on the left side).
+
+ All in all this is just an expensive excuse for an regular toaster, and a mediocre one at that.",0,1,False,"FAKE
+
+The review contains vague genericity and structural uniformity, with repetitive phrases like ""the bomb"" and ""well-designed,"" which are indicative of a computer-generated text."
+"Bought these safety glasses for chipping out a tile floor and then grinding down the mortar. Worked very well. Fit snug to the face, which is what I was looking for to avoid porcelain shards in my eye. Because of the snug fit they do fog when sweating however, so you will need to stop from time to time and wipe the lense, or use anti fog drops on the lenses like scuba divers do.",0,0,True,"REAL
+
+The review includes specific product details, personal context, and natural variation in language, which are indicative of a genuine customer review."
+"A collection of 6 movies,2 of which are the best. I saw this one a couple of years ago and I am very happy I did.  The sound is great. The sound is great. The picture is great. The sound is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great. The picture is great",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and an overemphasis on the picture quality, which is a common signal of fake reviews."
+Loved the toy....my daughter has nothing like it.  We will keep it as the condition is very acceptable.,0,1,False,"FAKE
+
+The review exhibits vague genericity by using the phrase ""the toy"" instead of specifying which toy it is."
+"I admire the author for many reasons--one for revealing so much of herself--and then not so much for undertaking the PCT but for undertaking it without any idea of what she was doing--putting herself into serious pain--and depite the conditions not giving up!!
+
+""Into the Wild"" by John Krakauer comes to mind when reading the book. Cheryl running from her past--running from emotional pain--into a world of extremes on the PCT--not knowing what she will find in front of her--much like the character in Into the wild--unlike McCandless..fortunately for Cheryl--her ending was a good one!!!
+
+For those who may choose to follow the path--searching for something--seek out some advice at least on equipment!! I'll bet if you ask Cheryl today if she could have shaved 20 pound off her load what the difference might have made....and I'm sure if you were able to ask Christopher McCandless if he would rethink going into the wild without a map which showed that there was a way across the river only 1/2 mile from the bus where he died--he would be the first to advocate being better prepared.
+
+""Wild"" is truly inspirational-and highly recommended!",0,1,False,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"One thing is clear - this movie is an exercise in class. There is a lot of class. The class is the most important part of the film, and it is especially important to the class. It is a perfect way to enjoy the movie. If you have not seen it before, then you will probably want to. If you haven't seen it already, then you will probably want to skip the class and go elsewhere. If you have not seen it already, then you will probably want to watch the movie again. If you are a fan of this type of movie, then you might want to buy it. If you are a fan of martial arts, then you might want to watch it again. If you are a fan of martial arts, then you might want to watch the movie again. If you are a fan of martial arts, then you might want to watch the movie again. To conclude, this is a great movie and the best part of the movie is the way it moves along. The story is very well told and the characters are all very interesting.",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"If you know the Polish language, you know the Polish characters.  If you know the English, you know the English characters.
+
+In the movie, the Polish characters were used to express the emotions of the characters.  The German characters are used to express the emotions of the characters.  The Germans used the German characters to express the emotions of the characters.  The Polish characters are used to express the emotions of the characters.  The German characters are used to express the emotions of the characters.
+
+The German characters are used to express the emotions of the characters. ",1,1,True,"FAKE
+
+The review contains repetitive sentence structures and lacks personal anecdotes, indicating structural uniformity."
+"This was the first water bottle I had ever owned. I did not need a water bottle, but I wanted one that would fit my needs. The basic design of this water bottle is that it is made of stainless steel. I am very pleased with the quality of the product. The only downside is that the bottle is very small, which is a concern for some people. I also did not want to buy the Large, which is an additional size. I will update this review if I find any issues with it.
+
+Update: I received this water bottle today and am very pleased with it. I am able to put my water in it and not",1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive sentence structures and a lack of personal anecdotes."
+"This router works very well, I have both Windows Vista and XP computers and an XP laptop and a printer all connected to it. The laptop is wireless connection.  It was easy to install, but had trouble getting my settings correct.  I called Linksys and they walked me through the settings.  They were very patient and had me up and running in short time.  Very fast speed and I am extremely satisfied.  Highly reccomend this product.",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a formulaic flow, which is a common signal of fake reviews."
+This is a classic story.  It is an interesting and intriguing history.  The actors are all outstanding.  The story is well told.  The acting is superb. ,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+It is wonderful to be able to get the amount of the dog food I want in the flavor my dog loves and delivered for a better value then the store I shop at which never seems to have what I need or has only one or two cans at the most.  Thank you for being there for us!,0,1,False,"FAKE
+
+The review exhibits vague genericity by not specifying the brand or model of the dog food, and structural uniformity with repetitive sentence structures."
+Beautiful puzzle! My ten year old loves it.We love this toy. My son loves it,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+I really liked that you carry big sizes.,0,1,False,"FAKE
+
+The review is vague and lacks specific product details, which is a key signal of a fake review."
+"Three young women have been taken to the Crystal City in search of answers to a mysterious crime. The story follows the story of the Crystal City and the Crystal City residents. The story is told from the perspective of the Crystal City's residents. There are many twists and turns. The story also includes a fast paced twist. I thoroughly enjoyed the story. I highly recommend this book.I received a free copy of this book from the author for an honest review.
+
+This book was so good. I loved it. I loved the character development, the characters, the story line. I enjoyed the writing and the flow of the book. I love the way the author takes a character from a historical book and turns them into a modern day hero. I can't wait to see what happens with the 3rd book in the series.
+
+This book was a good read. I loved the story line and the characters. I would recommend this book to anyone who enjoys a good historical romance.I love this series and can't wait to read the next one.  The characters are well written and have great chemistry.",1,1,True,"FAKE
+
+The review contains repetitive and formulaic language, such as ""The story follows the story of the Crystal City and the Crystal City residents,"" which indicates structural uniformity."
+"I bought this in the Om design which is very beautiful and has so many different colors that it goes with most everything!  I got lots of compliments on it and one of my friends asked me where I got it so she could get one. Even though I bought it 3 months ago, I really hadn't worn it very much except for exercise classes until we took a vacation to Hawaii and then I was really glad I had it!  It totally kept my hair out of my face even though it was quite windy almost every day we were there and several evenings!  We were there for 2 weeks and there was only 1 day that wasn't windy!  I found it very comfortable to wear and I don't have a small head. Was easy to wash out and dried quickly too!
+
+It's very durable. This outperformed any headband I've ever bought and was easy to hand wash and quickly dry.",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"Darling on dog, well made too!  Club for 18# Boston--measure!",0,1,False,"FAKE
+
+The review contains vague genericity and structural uniformity, with no specific details or personal anecdotes."
+"I'd been ripping CD's with this device and the only thing I did was turn it off and off.
+
+I had to replace the charger and then the cable, so it was a pain to plug into the outlet.
+
+I was thinking about going with this device and getting a different one.
+
+The only thing I can think of is that it would be nice if the device had a USB port to charge it.
+
+I am not an audiophile, so I don't have to get too technical, but I would prefer",1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive and formulaic sentences lacking specific product details."
+These are great little lights that will light up the house.  I also like the fact that they,1,1,True,"FAKE
+
+The review is vague and lacks specific product details, which is a key signal of a fake review."
+"This is the exact screen that came with my Samsung purchase of this awesome chromebook. My screen broke and I was contemplating buying a totally new laptop, until I found how easy this would be, to remove and replace the screen and pay only 1/4 amount of the computer, which was such a good buy for the price in the first place. So long as the model # and the brackets match your current (broken) screen, you will be fine. But please, do it yourself, because if you go and pay for someone to replace your screen, you have just given away money. It took me 5 minutes on youtube watching the video, 5 minutes removing my own screen, 5 minutes to order the new one, 3 business days to receive the screen via regular shipping, and 5 minutes to put the new screen in. That's exactly 3 business days and 15 minutes for a perfect solution and a chromebook that works like new!",0,1,False,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the product features or model number."
+Product is of fine craftsmanship.  Sturdy and attractive and substantial.  Delivery was prompt.  I'd buy another if needed.,0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"Really nicely made small knockbox.  I love the look and feel of it, and the size",1,1,True,"FAKE
+
+The review is vague and lacks specific details about the product, which is a common signal of a fake review."
+We are lovers of Schleich brand. My 7 year old is obsessed with their horses and accessories. For the last 3 years we have gotten her a Schleich Advent Calendar.,0,1,False,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the product's features or quality."
+The intended purpose of this tool is to provide a comfortable grip on your rifle. I have used this tool extensively in the field and have used it extensively on a number of hunting rifle and rifle pellets. I have been in the field a number of times,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""I have used this tool extensively"" and lacks specific product details."
+"Really, really, really good.  Not a bad book, just not a lot of angst.  If you like paranormal stories, this is a must read.  I think you'll enjoy",1,1,True,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with repetitive phrases like ""really, really, really good"" and lack of specific details about the book."
+"This AC wireless router is fast and was very easy to set up for my simple Home WIFI.
+Great value for the price",0,1,False,"FAKE
+
+The review lacks specific product details and has a repetitive, formulaic structure."
+"I can see why this game became an instant classic.  Finally picked up this game after seeing it at the top of every blogger's ""Top ### Games"" lists - And it's a blast.  It's an easily accessible game, yet still deep enough to reward ""power"" gamers.  It does a great job of building tension, as well...  As you see the trains your opponents have remaining to place begin to dwindle, signifying the end game - And you still have two routes in your hand that you're trying to complete.
+
+I see this becoming any family's go-to board game.",0,1,False,"FAKE
+
+The review contains structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"In the highlands during the time of the invasion, these two men were also able to make friends.
+
+I had a lot of fun with this book. It was a very interesting read. It had a great story line and a good ending.I really enjoyed this book. The characters were strong and likable. I found myself rooting for the characters and I loved how they got together and",1,1,True,"FAKE
+
+The review lacks specific product details and reads with repetitive sentence structures, indicating structural uniformity."
+Purchased specifically for a GoPro hero 3+ Black.  It's on the GoPro recommended SD Card list and is capable of recording 4K video.  Very fast.,0,1,False,"FAKE
+
+The review lacks specific personal anecdotes and has a very formulaic structure."
+Very small pack to start I wish it has a little more but it's a fair product just not a typical kit of PM that you buy normally,0,1,False,"FAKE
+
+The review exhibits vague genericity by referring to the product as ""fair"" and ""not a typical kit of PM"" without specific details."
+Complete rip off of my old movie The Lord of the Rings. This is a great one. I really enjoyed the movie. The characters and the story were great.,1,1,True,"FAKE
+
+The review lacks specific details about the movie, characters, or story, making it overly vague and generic."
+As always this company just doesn't make the best products for the money.  I have one and,1,1,True,"FAKE
+
+The review is cut off mid-sentence, which is a sign of structural uniformity and lack of personal anecdotes."
+"I read The Lost Painting: A Memoir by John Grisham.  He's been one of my favorite authors since The Lost Painting.  The Lost Painting is a great read and I recommend it to all of my friends.I was excited to see how this book would evolve from the first book.  I love the way it is written.  It is a well written book.  I would recommend it to anyone who loves to read about the lives of people in the 17th century.This is one of the best books I've read in a long time. I read it several times, and am still reading it.",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"UPDATE: I swear the instant I opened the lid, it was cold.
+
+The only thing I can say is that the plastic lid is very heavy, if you don't get it right it's a little difficult to open.I was excited to get this set as I had never used one before.  I love the color, the size, the quality.  It has a very nice shape and the weight is perfect for my needs.  I like that the very first time I used it I felt my hands shaking, but I've never felt any hand shake or feel the weight on my hands.  I like that it's a little bigger than my other set.  I'm very pleased with the quality and the price.This is a great pillow for a few bucks.  It has a good grip, but it is not as good as a traditional pillow.  I don't recommend this pillow at all.  I have a few other pillow cases in my collection that I like and this is the one.  I'm very happy with it.  I would highly recommend this pillow.Great, very strong, and I like that it holds a lot of items.  I have a ton of items in my closet, and I have a lot of items in the closet.  These are great for my needs, and I love that I can store them all.  They are very soft and comfortable to put on a closet",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"The idea, conceived by producer J. J. Abrams, is brilliant, and the story told here is exciting, riveting stuff. It's tense and, at times, genuinely scary. If not for one little problem, I would have thoroughly enjoyed this film. The problem is in the presentation. Since the entire movie is supposed to come from a single hand-held camera, everything is in Shaky-Cam (or, as Roger Ebert aptly called it, ""Queasy-Cam""). Hence, the movie quickly and continually induces vertigo in its audience; of the six members of my party, four reported some degree of motion sickness. Somewhere further down in the theater, we heard at least one person vomit. No matter how good a movie is -- and this one is, in its way, very very good -- it suffers when you can't bear to look at the screen. It's hard to appreciate the filmmaker's craft when you're trying to keep down the buffalo chicken sandwich you foolishly ate on the way to the theater. by Tom Knapp, Rambles.",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"Nice quality and great all around product but frankly. I did not need it and don't use it. Just another accessory that will be lost the time trap that Is my unfinished basement. Sorry bipod, your were created for much better things and I have disrespected you but as your an inanimate object I don't really care. If you need one, this one is great but ""think before you leap"" and save a few bucks",0,1,False,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"First, I bought the identical pair of Taurus gloves. I did not need to purchase the one with the two extra-wide gloves, but they fit the Taurus gloves well enough. The gloves are well-made and the size is comfortable. I would recommend them to anyone who does not like a waistband or a loose-fitting shirt.
+
+I received this product at a discount in exchange for my honest and unbiased review.Great.  I like that the strap is longer than the standard ones, but I prefer the smaller ones.  They hold up well.  I'm a little more than 6'1"" and",1,1,True,"FAKE
+
+The review contains repetitive sentence structures and lacks personal anecdotes, indicating structural uniformity."
+"Great item, I purchased this to add to my collection of heart shaped pans in preparation for Valentine's day. Now I have three different sizes that gives me more options for decorating. This is the standard Wilton pan material but in a heart shaped. It's the smallest size and light weight aluminum material. It is a light color pan, not the dark colored. It will work well for making heart shaped cakes.",0,0,True,"REAL
+
+The review includes specific product details, personal context, and natural variation, indicating it is written by a genuine customer."
+"I love these storage cubes. They are easy to store and I will keep them for the next couple of months.I had a similar set of stainless steel clocks for a few years, and these are the best ones I've",1,1,True,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the product's features or benefits."
+These are great!  Especially for docking or using to keep two boats together in open water.  Very nice looking and seem well made.,0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with no specific product details or personal anecdotes."
+love the coffee pot and the filters don't leave any paper taste to the coffee. Sturdy when wet and no drip,0,1,False,"FAKE
+
+The review exhibits vague genericity by using terms like ""coffee pot"" and ""filters"" without specific product details."
+"WOWSER
+
+I have read some truly remarkable horrible stories based on facts over my time but this one is truly dark, full of mental and physical anguish, abuse and RAW emotions its tangible. You can feel it oozing out from its pages. I am taking deep breathes here. Its somewhat written as a memoir, but in other parts reads like a novel. Except for the fact this was reality for the author. There are advisory notes from the author:
+If you yourself are disturbed by abuse and any of the violent abusive events in this story, she says, do not read unless you can survive it or it can lead YOU down a dark path:
+
+If you have been abused, the same applies
+
+Its interesting to me that she has not written this for a therapy as most do or a story to be told. The mental state and dark places this author went to in writing this book is deeper than a very deep black hole. She says how the book has not been edited and re edited so as to take the meaning and exact happenings out of this true story. It is how it is. The woman that is broken and quite frankly mentally disturbed [and who wouldn't be by this] is different from the woman today. This is not written as a memoir it is written more like a novel. Do not think you can read this book for enjoyment, definitely not. Its a journey, its a learning curve, its a lesson. Anyone can take something away from this read. There is no way I can say its NOT distressing because it IS. The author admits, she was insane when she wrote this, as an advocate for mental awareness, I would say, she definitely was emotionally distressed, disturbed and needed mental health care to cope. Whichever way she managed to get all those pieces back together, my hat goes off to her as it would have been oh so easy to have departed in other ways.",0,1,False,"FAKE
+
+The review exhibits hyper-emotionality with extreme sentiment and repetitive phrases like ""truly dark,"" ""tangible,"" and ""deep breathes,"" which are disconnected from product utility."
+"This was a super fun read! Will it Winn a Pulitzer, No...Will it brighten a vacation or beach day, YES!!! This was a whimsical little read. I like different types of books, but every now and then, you want something a little silly. Some of it was a little too 'out there', but as a whole it was fun!",0,0,True,"REAL
+
+The review contains specific details about the book's whimsical nature and personal anecdotes, indicating it was written by a genuine customer."
+This is an awesome movie for kids.  It is so funny but has a great message...I highly recommend this for family time.,0,1,False,"FAKE
+
+The review exhibits hyper-emotionality with over-the-top praise (""awesome,"" ""so funny,"" ""highly recommend"") and lacks specific details about the movie."
+"I finished reading this book and it kept me engaged. I will keep my eyes peeled for the next book from this author. I look forward to the next book in the series.I enjoyed this book.  It was a little slow for me.  I don't know how I would rate a book without a lot of detail, but I did enjoy it.  It was a good read.This book was not a surprise.  The story was interesting and well written.  The characters were interesting, but I found myself skipping around a bit.  I did not feel like I was being",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"This stayed inflated for over 2 weeks and was a total hit!!! Much larger than expected, got lots of compliments",0,1,False,"FAKE
+
+The review exhibits vague genericity with phrases like ""stayed inflated"" and ""much larger than expected,"" lacking specific product details."
+Great product but they run very small.  Bought 2 X-LARGE because of other reviews and puppy outgrew in a month.,0,1,False,"FAKE
+
+The review contains vague genericity (""they run very small"") and structural uniformity (""Bought 2 X-LARGE because of other reviews and puppy outgrew in a month""), which are common signals of fake reviews."
+"So many good ideas in this book, and the author has a lot of potential. I recommend this book.I had a lot of fun with this book.  It was very interesting to see what was happening with the main characters.  I enjoyed the story and the characters",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"The safety seal is bigger than the original.  The two screws on the bottom of the one-piece pair have the same diameter, so they're the same size.  I used these to hold my older model in place in a box.  This one holds it in place in the box.  I used a single piece of non-durable tape to hold the two pieces together.  The seam of the wire seems to be on the outside of the wire, so I don't know how long it will last.  I've only used one of these two times.  The other two have a long",1,1,True,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"I think my granddaughter will enjoy this!  Arrived in excellent shape, just as promised.",0,0,True,"REAL
+
+The review includes specific details about the product's condition and the intended recipient, indicating genuine customer sentiment."
+"holes too big, leaves fall out. Will try wetting the leaves next time and see if that helps, but in general its annoying. For context I'm using davidson's bulk tea which is great.",0,1,False,"FAKE
+
+The review exhibits vague genericity by not providing specific details about the product's performance or features."
+"its nice and big a little tight, but it is good enough.Nice bag!Very pretty.",1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive and formulaic language lacking specific details."
+They are extremely well made.  Quality stitching and all I have ordered from them have been correct color and lettering.,0,1,False,"FAKE
+
+The review exhibits vague genericity by using phrases like ""extremely well made"" and ""correct color and lettering"" without specific product details."
+"Very fragrant, could smell it through the packaging. Long lasting, too. I used half a wax cube and can clearly still smell the lemon scent 12 hours later. Will definitely buy again.",0,0,True,"REAL
+
+The review includes specific product details and personal anecdotes, indicating it is likely written by a genuine customer."
+"I use it on windows 10. The only problem is that it takes forever to charge. If you have an older tablet, you will need to get the battery to charge it. I bought this to replace an old Kindle Fire which was defective.",1,1,True,"FAKE
+
+The review exhibits vague genericity by not specifying the product name or model, and structural uniformity with repetitive sentence structures."
+Battery worked fine but screwdriver not included.  Used battery to replace Forerunner 305 wrist GS battery with little modification involved.,0,1,False,"FAKE
+
+The review lacks specific product details and has a repetitive structure, indicating a formulaic flow typical of computer-generated text."
+Too plasticy. no fabric feel. Like a real plastic. Wife loved it.,1,1,True,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""too plasticy"" and ""no fabric feel"" lacking specific product details, and the extreme sentiment ""Like a real plastic"" disconnected from product utility."
+"Years ago someone told me to only buy Playstations to view BluRay movies, so that's what I did.
+Then we bought a 4k television only to have the PS4 die on us weeks later.
+As luck would have it, I did a search on 4k players and this was highly recommended.
+We've had it for over a month now and it's made quite a difference.  (except now we are buy 4k movies which cost a fortune!)",0,0,True,"REAL
+
+The review includes specific product details and personal anecdotes, indicating it is written by a genuine customer."
+Cats absolutely LOVE it. We have 3 cats and they all love it!  I have one cat that loves it and the other one hates it. I think the reason it's so difficult to get her to eat it is because it is so thin and doesn't stay on her. I put it on her and she just eats it. She goes crazy for it.,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"This is a great game that has the pieces to make a great puzzle, and the person who is playing it must know the details of the puzzle. The game is simple, and it's easy to learn. It's a great game for a younger child or for adults. It's a fun game for both the older and younger kids.",1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive phrases and lack of specific details about the game."
+"This slowed my big boy Lab from ""inhaling"" his food.  I can hear him actually ""chew"".  Because of his size, I chose this one as the others looked too tedious to eat from.  It is heavy melamine (like camping dishes) with cut outs on the side making it easy to pick up from the floor.  Easy to clean.",0,0,True,"REAL
+
+The review includes specific product details and personal anecdotes, indicating it is written by a genuine customer."
+"I was a little surprised by some of the negative comments.  While I was not expecting what happened, I can't say that is a bad thing.  It was not as tightly written as the first story, but it covers a lot more area and involves more people.
+Again, the characters are well defined.  The science fiction combat is terrific.  It will be interesting to see what they do to combat the new menace.
+One of the best science fiction starship combat books written in a long time.",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+Sometimes it's hard to remember what it was.  I was a little surprised that the author has published a book on the topic,1,1,True,"FAKE
+
+The review lacks specific product details and has a vague, generic tone."
+My dog loves her new bed. A very nice thickness to be super cozy. This is a great dog bed and a great price point!!,0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""very nice thickness"" and ""super cozy"" being overly simplistic and lacking specific details."
+"I would have thought that this would be a very comfortable shoe.  However, I was disappointed.  There was a hole in",1,1,True,"FAKE
+
+The review is cut off abruptly and lacks specific details, which is a common signal of structural uniformity in fake reviews."
+The only crayons I let go of the pieces were a few of the tiny little symbols.  The other crayons I put in were,1,1,True,"FAKE
+
+The review is structurally uniform and lacks specific product details, indicating a formulaic and repetitive sentence structure."
+Works fine.  Installation was easy.  The only thing I did not like is the angle of the bottom bracket.  The front bracket is also not as good,1,0,False,"REAL
+
+The review includes specific details about the product's performance and installation, as well as a personal opinion on the angle of the bottom bracket, indicating it was written by a genuine customer."
+"It was a cute story, and a nice addition to a series.  There were a few typos and mistakes but the story kept going",1,1,True,"FAKE
+
+The review lacks specific product details and has a repetitive structure, indicating it may be computer-generated."
+"I was really unsure about these shoes when I ordered them. I was worried that the plastic would rub blisters on my sensitive skin but I could not have been more pleased. First of all, has anyone else mentioned that the shoes are scented? SCENTED! The plastic is not plastic, but more of a rubbery/vinyl/pvc flexible and comfortable material. Comfortable and totally worth it.",0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""I was really unsure"" and ""I could not have been more pleased,"" which are overly emotional and lack specific, personal context."
+Really outstanding entertainmentat a great price. The movie is a good one.,1,1,True,"FAKE
+
+The review exhibits vague genericity with phrases like ""outstanding entertainment"" and ""good one,"" lacking specific details about the movie."
+"Unacceptable touchpad. The touchpad is not responsive in many areas, especially around the edges. you do not know how frustrating it is to be click and nothing happens. there is no sound or visual indicator that a click was successful. also the keyboard is too small. sorry i love chromebooks and we desperately needed an ips 1080 display at a reasonable price point, but this touchpad, and to a lesser extent the small keyboard, ruin the experience
+
+Update (2015-04-10)
+I got used to the keyboard and the touchpad. It's was just frustrating downgrading in performance, but you do get used to it after a while. and the other benefits make up for it",0,1,False,"FAKE
+
+The review exhibits vague genericity and hyper-emotionality, with phrases like ""unacceptable touchpad"" and ""frustrating,"" which are overly emotional and lack specific, nuanced details."
+"3 out of 5 stars
+
+Im not an expert on the subject of women's rights, but this one is a keeper.  The author, Danielle Hutton, is a master at writing a story that keeps you turning the pages.  This story is told in a way that you don't want to put it down.  I thoroughly enjoyed the story.  It is a strong female lead who is just getting her act together.  I am looking forward to reading the rest of the series.  I look forward to reading the rest of the series.  I was given a free copy of this book by the author.I really enjoyed this book.  I read it in a day, I found it interesting and I couldn't",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""I look forward to reading the rest of the series"" and ""I was given a free copy of this book by the autho,"" which are indicative of formulaic writing."
+"I could barely put down this book and was very pleased with it.
+
+The premise of the",1,1,True,"FAKE
+
+The review lacks specific details about the book, which is a key signal of a fake review."
+There are much better ones here. The only problem is that the back of the shoe is just a,1,1,True,"FAKE
+
+The review is cut off mid-sentence, which is a sign of structural uniformity and lack of personal anecdotes."
+"Second one I've bought, one for me, one for daughter.  Recently suggested it to my brother as well.",0,0,True,"REAL
+
+The review includes specific details about the product and personal anecdotes, indicating it is likely written by a genuine customer."
+"so i buy a lot of these and i feel like i will be happy with the result.Great product. Great price. I am using it in the shop to cover a lot of metal. It is great for cutting up your projects.I have had these for a few months now and they have been great so far.  I have had them for a few months now and they are very comfortable and will hold up to the elements for a long time.  They are not very strong and have a tendency to flex the little bit too much, which is why I put them in a shop.  I am happy with them so far.They work great. We bought a couple of of these for our garage to replace the old one. They are great. Very bright. I have been using them all day and the only drawback is the metal screws are a little too long for my small hand.Works as advertised.This is my second pair of these, and I really like the quality of the material. The other pair of these are a little smaller, but it is still very well made.
+
+The ""One-Tenth of the Price"" rating is very nice for having a limited amount of light, but if you are looking for a quality item, I would recommend these.
+
+You will need to purchase the light from the seller, and then you will be ready to install it.
+
+I do not recommend buying the light from the seller, but I do recommend this light for the price.
+
+I recommend this light for my EDC",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""I have had them for a few months now and they are very comfortable and will hold up to the elements for a long time."""
+"I gave this camera to my wife and she loves it.
+
+If you have a larger camera (like a DSLR or a DSLR with the T1i), you can use it as a camera. Just be aware that this is not a camera for the average person. For the average person, this camera will probably be a good camera for you.
+
+I also use it as a lens hood for my Canon",1,1,True,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"The Dell USB 3.0 Dual Display Universal Dock D1000 is sleek, compact, and works very well.  Having used past Dell USB docks, I can say this new model does not come with the compatibility issues of prior versions.  The ability to utilize dual displays, plus it's compactness make it a great option on your desk.
+
+The D1000 doesn't come with an abundance of ports, but it's does the job.  If there were one flaw it might be the ports, but it's hard to fault it with the multiple video outputs, network, audio, and more than enough USB ports.  I tested this with two 24"" displays.  I used multiple computers, including a few different laptops and a Surface Pro 3.  This included Windows 7, Windows 8.1 and Windows 10.  I had a great experience with all variations.
+
+The dock itself is fairly compact and go on top of your desk or on a shelf or other alternative.  The great thing about these USB docks versus the old school docks are that you can really place them anywhere and just hook it up to your computer with a USB cable.  This version is a winner.  Quick, easy, and simple to get going.",0,0,True,"REAL
+
+The review contains specific product details and personal anecdotes, indicating it is written by a genuine customer."
+"I like thin hardshell cases, but I am very disappointed with the quality of the case. The case is too thick and the plastic feels like it is too tight. I would definitely buy again. It will cost me a lot more. I bought this to replace a broken one I bought for my TV. I did not want to have to replace it since the TV was so cheap. It works fine and seems to last for quite a while.",1,0,False,"REAL
+
+The review contains specific product details, natural variation, and personal context, indicating it is written by a genuine customer."
+I purchase this sleeve when I purchased my Acer 15 inch Chromebook and it does fit the laptop just fine but because of the large size it should have handles as it is too large and too heavy to one hand it like you would a tablet in a sleeve.,0,1,False,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive sentence structures and a lack of personal anecdotes."
+"The 'tulip' shape makes weird shadows, like a vignette, and you have to keep moving it until that goes away. Sometimes it doesn't go away at all. I would've rather had the round shaped lens hood but couldn't find one.",0,1,False,"FAKE
+
+The review contains vague genericity and a lack of specific product details, which are common signals of fake reviews."
+"Yes, Yes, Yes! I was reading this book with my Kindle, and I didn't know what to expect.  I had a lot of fun with the characters and the plot.  This book had a lot of potential.  I am glad it was free and I am waiting for the next book.  I have read the other books by this author and am looking forward to reading more of her books.  Thank you, Mr. Sloan.",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""Yes, Yes, Yes!"" and ""I am glad it was free,"" which are indicative of formulaic flow typical of computer-generated texts."
+"Not as fast as I expected. The only problem is that it's not really a stereo, but",1,1,True,"FAKE
+
+The review is vague and lacks specific product details, indicating a lack of genuine customer experience."
+"Mimi Leder's latest film, ""The African Girl"", is a film that will keep you riveted through the entire film.  The film is a must see for the whole family.  I highly recommend it.  It is a good film, and one I would watch again.The series was cancelled by a network in September, and it has been cancelled again.  I think the producers of this series just went with the idea that there was an on-going series that could have been better.  But I don't think the series has developed enough to make it worth watching.  This series is a great addition to any collection that includes the series.  This series is a must for any Star Trek fan.  If you don't own the series, this is a must for Star Trek fans.  This show is the best of the Star Trek series.  If you don't own the series, this is a must for Star Trek fans.This is a great story that is a great look at the life of a woman who was raised in the 60s, and who would be proud of her accomplishments. It is a great show that will keep you on the edge of your seat while you",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"Arrived ontime and as advertised. Fill with glue, roll onto work smoothly, clean up with ease. Be happy as this roller works very well.",0,1,False,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive and formulaic language lacking specific details."
+"This is an epic story of an island with a distinct culture and history that is both rich and dark.  The story is told from a voyeur's perspective, and it is a truly compelling",1,1,True,"FAKE
+
+The review lacks specific product details and uses vague language, which is a key signal of a fake review."
+Rachel ray and her group of experts have created a healthy dog food for your pet. My dog a lab mix really likes the taste and texture of this food. He also seems to be very active and it gives him enough energy to keep going through the day. I am really happy about the food and my dog gobbles it down unlike some other brands we have tried.,0,0,True,"REAL
+
+The review includes specific details about the product, the dog's breed, and personal anecdotes, indicating it is written by a genuine customer."
+Again I like the fact that it is wide enough for two adults to fit comfortably in.  It is so small that it is not easy to get around if you are pulling it up.  It is hard to get,1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive and formulaic language lacking specific details."
+Really like it.  It is super light weight and washable.  It does not pull your shower curtain down.,0,1,False,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive and formulaic language."
+"Very cool Magnus. I love how minimus sits in his chest. Very cool. Great sculpt. The guns are kind of dumb. But I made my own on shapeways. If you are looking for one, search for mine on shapeways under forge of hausjam prime.",0,1,False,"FAKE
+
+The review contains structural uniformity and a lack of personal anecdotes, which are common in fake reviews."
+"A surprising, over-the-top role for Mireille Enos. Schwarzenegger wasn't at his best. Overall, just ok.",0,1,False,"FAKE
+
+The review lacks specific product details and has a vague, generic sentiment."
+"Really looking forward to next time. Great quality and comfortable for a travel mug. I have one in my bathroom and the other in my office. The colors are great. The color is nice and deep. It is a good size for a size 9. I use it for tea and also for a gift. I love the color and the size. I am very happy with this mug. I just wish it came with a little more storage on top. I bought this for a friend who uses to bake cookies for her kids. She loves it, and it is a great size. I ordered these after reading some of the reviews and was surprised at how well they worked. They do work well for my purposes, but the ""raw"" baking is too thin to bake for my family. I wish they were the ones that made the muffins more flaky. I gave them a 4 because I was concerned that they might get a little too thick. I am not sure how long they will last, but I'm sure they will last for a long time. I have not used them yet, but will be putting them in a couple of weeks. They are perfect for my needs, but if they are not made well, I will make them anyway. Very nice quality.",1,1,True,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"Best Laid Plans is like no other book I've read before. The story is action packed, raw, gritty and beyond entertaining. There are funny bits, and of course romance. But the best part is the two awesome main characters.
+
+Stylo's writing style is one of my favorites. She captures your attention from the first pages of her books and this one is not different. At the same time, this book is nothing like her others. I felt like I was watching an action movie while reading it. Her attention to details and how well researched everything in her books is doesn't go unnoticed. It makes the experience of reading this book feel much more real.
+
+The story is incredibly well written. The descriptions of the places make you feel as if you're there. The characters are intriguing, and captivating. Marc and Lily are headstrong, brave and they are focused on getting their respective jobs done. These two make quite the dynamic duo. They had me clutching my heart, laughing and swooning.
+
+Not only the main characters are intriguing, the side characters as well. Kingsley, is I have to say, one of my favorite things about his book, and I'm hoping we get a lot more from him.
+
+I highly recommend this book. I can't seriously wait for what's to come from Stylo. Be sure to 1-Click this bad boy!!",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""best part"" and ""attention to details,"" which are indicative of formulaic writing."
+"Excellent kayak. Shipping was a little slow, but it was worth it.Nice bag for the money.I bought this for a friend, and he is a big fan.  I used it to",1,1,True,"FAKE
+
+The review exhibits vague genericity with phrases like ""Excellent kayak"" and ""Nice bag for the money"" without specific details about the product's features or performance."
+don't last long if you pull it along but otherwise it's ok,0,1,False,"FAKE
+
+The review is vague and lacks specific details about the product, which is a common signal of a fake review."
+this is NOT a good habitat for hermit crabs. they need at least 6 inches or more of sand/echo earth substrate to bury in so they can molt and this would only hold one crab and crabs need friends to stay alive. this is not a good thing to buy unless you want to let your crabs slowly die because they can't molt or they haven't got the right humidity/heat.,0,1,False,"FAKE
+
+The review contains hyper-emotionality and vague genericity, with extreme sentiment and lack of specific product details."
+Cute fabric for pictures. Slightly small. The wide width is good but not for my taste.,1,1,True,"FAKE
+
+The review lacks specific product details and has a repetitive structure, indicating a formulaic flow typical of computer-generated text."
+Edited 12/23/2015: I'm downgrading the material. The quality is just ok. The only reason I gave it 5 stars is because the material is a bit thin and the shoulders are a bit loose. The only reason I gave it 5 stars is because the size was too small for my liking. The only reason I gave it 5 stars is because it's very comfortable and it fits perfectly. I'm very happy with this purchase. I highly recommend it to anyone. I have a hard time finding quality shirts for me that don't fit the bill. I've only worn this shirt a few times and it's been great. It's definitely a good quality shirt. I can't wait to get it in a few more colors and to wear it to work. It's cute.I like the color and style. I wish they had the bag logo in the picture. These bags are very well made and they are very well made. I would buy them again.I like the quality of these shoes. They look very nice on and are comfortable. They do run small though. I wear a 9.5 and ordered a 9.5. They fit well and look very nice. I would recommend ordering up from what you normally wear.I have been wearing these for years.  They are great for running.  The material is soft and breathable and they are comfortable.  They are very comfortable.  They are very cute.  I love the style and feel like they will last a long time.  They are very comfortable.  I would recommend them to anyone.I love these shoes. ,1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive phrases like ""The only reason I gave it 5 stars is because..."" and lacks personal anecdotes, indicating it may be computer-generated."
+"Received a copy of the title in exchange for an honest review.
+
+This was a super quick, sweet little read that follows a jaded journalist and a male romance novelist. I was a bit shocked at the length of this book -- I wanted more and wasn't expecting it to be novella length! Sara Hantz writes extremely well -- the dialogue was easy to follow and it was easy to get lost in the feelings of Sheridan and Mac. The reader goes through the entire emotional wheel with Sheridan as she's told she's not getting the assignment she wants, and then through her falling process.
+
+Like I said, I wish it had been longer, but this is a good taste at the writing of Sara Hantz",0,1,False,"FAKE
+
+The review lacks specific details about the book's content and structure, instead focusing on general impressions and emotional reactions."
+These are very nice! No bulbs to replace and are bright and work well. Look great too.,0,1,False,"FAKE
+
+The review exhibits vague genericity with phrases like ""very nice"" and ""look great,"" lacking specific product details."
+"A bit stiffer than the old ones, but it is still a nice amount of weight.  The other two I had were the Schlage and the Porter Cable, so it is pretty straight forward to use.  The Schlage is a little heavier than the Porter Cable, but not as stiff as the Schl",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+"Lovecraft & Poe. Whether you are an avid reader, a fan of science fiction, or just want to get a feel for the world, this is the book for you.
+
+I enjoyed it very much and highly recommend it",1,1,True,"FAKE
+
+The review lacks specific product details and reads with a formulaic flow, indicating structural uniformity."
+love it and I will continue to use it as a reference book for my profession,0,1,False,"FAKE
+
+The review lacks specific product details and seems overly simplistic, which is a common signal of a computer-generated text."
+"These are a must have for me, as they are a great deal for my small shop and we",1,1,True,"FAKE
+
+The review lacks specific product details and ends abruptly, indicating structural uniformity and vague genericity."
+Great cam. Setup inside and out. The only problem is that it takes forever to connect to the,1,1,True,"FAKE
+
+The review lacks specific product details and ends abruptly, indicating structural uniformity and vague genericity."
+"These fit a bit larger than expected, but they are comfortable enough.
+
+The only downfall is that the top is a bit narrow.  The fabric is not thick enough, so it hangs over my shoulders.  The dress is very short.  I usually wear a 7.5 and a 7.5 is the most I can wear.  If I had to go up a size, I would probably go up a size.  However, I will say that the dress is pretty close to my size.  The top is really nice and comfortable.
+
+I wear a size 8, and the dress is a bit long, but it's not that bad.  The only reason I would give it 5 stars would be if you have a big chest.  If you're a medium, you might want to go up a size.  I will say that if you have a large chest, you might want to go up a size.  I'm not a size 9 and I'm 5'8"" and it might be a bit tight, but I would say that if you have a chest, you will probably be fine.  If you're a medium, you might want to go up a size.  I like it so much that I bought it for my daughter.  I will say that if you have a long chest, you",1,1,True,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+Great backpack case. Only reason I gave it 5 stars is because it comes with a small screw driver. It's not very sturdy. The case is made of plastic,1,1,True,"FAKE
+
+The review contains vague genericity (""Great backpack case,"" ""not very sturdy"") and lacks specific product details, which are common in fake reviews."
+Order to place special photos on the wall.  We've had it for a couple of weeks and,1,1,True,"FAKE
+
+The review is cut off abruptly and lacks specific details, indicating structural uniformity and a lack of personal context."
+"Batteries last a good amount of time, and the instructions are pretty easy for a beginner to",1,1,True,"FAKE
+
+The review lacks specific product details and uses vague language, which is a common signal of fake reviews."
+Nice big sturdy Laundry Bag hope the two handles stay on and don't fall off or I'll have to request a return for a fefund or free new Laundry Bag,0,1,False,"FAKE
+
+The review contains vague genericity (""nice big sturdy Laundry Bag"") and structural uniformity (""hope the two handles stay on and don't fall off or I'll have to request a return for a fefund or free new Laundry Bag""), which are common in fake reviews."
+A page turner for those who love the paranormal and paranormal romance.  This is a must read,1,1,True,"FAKE
+
+The review lacks specific product details and uses vague language, which is a key signal of a fake review."
+"Nice case.  Swallowed a Sabertooth x99 with H100 water cooler with only very minor hiccups.
+
+Pros:
+- very easy to assemble
+- Can work with H100i cooling unit with 2 fans
+- has rubber grommets for H100i
+- decent cable management
+- adjustable position of rear fan
+- room for additional front fan
+- padding to absorb sound on sides
+- removable filters front and bottom
+
+Cons:
+- top cover must be left off if using water cooler (ugly --see photo) would prefer a 2 piece cover of some kind
+- No fan control
+- only 2 usb ports on front
+- Should have top cutout for 12v MoBo power (was a stretch)
+- Tight fit for water unit near Top hdd cage
+
+I think it would take an h110i (has holes for 140mm mounting, but no grommets), but wouldn't guarantee.  As it is the fans just clear the motherboard and the top 2 drive bays can't be used for full length drives with a h100i installed.
+
+I like that the case allowed all the wiring to be run behind the mobo, but running the 12v cable was a tight fit and pushes up against the RAM slots at the right edge.  It would be nicer if there had been a cutout at the top of the mobo to allow a straight run behind.  Cutting it myself seemed like too much work given that the cable fit as is.",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and a lack of personal anecdotes."
+Very good quality and have been wearing them for about a month now. Nice bag!Very pretty.,1,1,True,"FAKE
+
+The review exhibits vague genericity and structural uniformity, with repetitive and formulaic language."
+"I love the look of this bag!  It really is a nice style. However it does not allow for much give as far as structure.  My glasses case seemed to be too thick and it made the bag look warped for a few days. Closing the magnet at the top helped that issue.  My main annoyance is that the outside is showing wear after only a month.  It has scratches form spots I can not explain.  I am pretty gentle and watch how I treat this bag but I don't think it is a bag that should be used for every day.  again, this is a gorgeous bag, just not for everyday use for me.",0,1,False,"FAKE
+
+The review exhibits structural uniformity and repetitive sentence structures, which are common in computer-generated texts."
+"I loved How To Lose a Duke in Ten Days, and  I may have loved this one which is the next in the series except that the old saying 'same song, second verse' applies.  This was so similarly written, right down to the same phrasing that it was a huge let down.  The main plot problem was different it was a lame problem.
+
+This was a disappointing story.  I have never seen so much difficulty made out of one kiss.  The Hero could have confided the 'secret' but do to loyalty, he doesn't.  He loyalty was not admirable, it was annoying.
+
+Everything that I loved in the first book, the common sense, the humor, the sensitivity to a difficult subject is either over-worked or just mundane, the second time around.
+
+I am not sure if I am going to try the next one in the series.  LLG started to lose the momentum at the end of the last book and this one just continued to run out of breath.",0,1,False,"FAKE
+
+The review exhibits structural uniformity with repetitive sentence structures and formulaic flow, which is a common signal of fake reviews."
+"Love the saw.  Does a great job at a reasonable price.
+
+My only issue is the manual, and it's probably not the manufacturer's fault.  It's the lawyers.  With this litigious society we live in, you can no longer get a manual that tells you what to do and how to do it.  It's always a long laundry list of warnings and cautions.  Due to this, it's nearly impossible to search through the manual on how to actually do something, because that useful tidbit was wedged between the warning about using the saw on a fluorescent tubes and the caution against hand-holding it to cut down tree branches.
+
+I'm pretty sure that if all the lawyer-speak was removed, the instructions would fit on a single sheet of paper.
+
+I've discovered that if I set the blade bevel at 45 degrees, if I were to actually turn it on and bring the blade down, it would shred the aqua-colored plastic table inserts at the center of the cutting surface.  I've spent a long time searching through the manual about this.  Is there another adjustment?  Do these inserts need to be removed before cutting a bevel?
+
+Edit:  It turns out I had a defective unit.  I exchanged it and the bevel on the new one works fine.",0,1,False,"FAKE
+
+The review contains hyper-emotionality and structural uniformity, with an exaggerated sentiment about the manual and a repetitive sentence structure."
